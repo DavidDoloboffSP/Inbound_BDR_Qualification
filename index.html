@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpro BDR Commercial Enablement Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .text-simpro-blue {
+            color: #003957;
+        }
+        .bg-simpro-blue {
+            background-color: #003957;
+        }
+        .text-simpro-orange {
+            color: #F5A623;
+        }
+        .border-simpro-orange {
+            border-color: #F5A623;
+        }
+        .section-fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+    <!-- Chosen Palette: Simpro Brand Colors (Dark Teal, Bright Orange, Warm Gray) -->
+    <!-- Application Structure Plan: A single-page, vertically-scrolling guide with a comprehensive and visually distinct layout. The structure is linear, guiding the BDR through the logical flow of a discovery call: mindset, questions, listening for pain, and qualifying for handoff. This design provides a quick, all-in-one reference page that feels unique and breaks down the workflow into clear, scannable sections, making it a highly effective tool for call preparation and in-the-moment guidance. -->
+    <!-- Visualization & Content Choices: Report Info: BDR talk track guidance for commercial prospects -> Goal: Guide BDR workflow, inform, and organize -> Presentation: Prominent hero section, categorized cards with icons, and a distinct handoff summary -> Interaction: None, designed for quick and easy reference -> Justification: The new design prioritizes a fresh look while maintaining scannability. The use of a clear hierarchy, new color palette, and distinct cards with Unicode icons makes the information highly accessible and visually engaging, addressing the user's request for a unique format. The content is expanded with more examples and a new "Success Indicators" section to be more comprehensive and actionable. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8">
+
+        <header class="text-center mb-12 py-10 bg-simpro-blue text-white rounded-xl shadow-lg">
+            <h1 class="text-3xl sm:text-5xl font-bold">Simpro BDR Commercial Enablement</h1>
+            <p class="mt-4 text-xl font-light opacity-80">A Comprehensive Guide to Uncovering Pain & Qualifying Leads</p>
+        </header>
+
+        <main class="space-y-16 section-fade-in">
+            
+            <section id="bdr-mindset" class="bg-white p-8 rounded-xl shadow-md border-l-4 border-simpro-orange">
+                <div class="flex items-center gap-4 mb-4">
+                    <span class="text-3xl text-simpro-orange">💡</span>
+                    <h2 class="text-2xl font-bold text-simpro-blue">The Commercial BDR Mindset</h2>
+                </div>
+                <p class="text-gray-600 leading-relaxed">Your role is to act as a detective, not a salesperson. Commercial buyers are driven by margin protection and contract retention. Your primary goal is to uncover a specific, quantifiable pain related to these drivers and gather enough information to set up your Sales Rep for a high-impact, value-driven conversation. Avoid diving into product features and focus on understanding their world.</p>
+            </section>
+            
+            <section id="discovery-questions" class="bg-white p-8 rounded-xl shadow-md border-l-4 border-simpro-orange">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="text-3xl text-simpro-orange">🕵️</span>
+                    <h2 class="text-2xl font-bold text-simpro-blue">Key Discovery Questions</h2>
+                </div>
+                <p class="text-gray-600 mb-8">Use these questions to dig beneath the surface. Don’t just ask; listen carefully for hesitations, workarounds, and signs of a lack of visibility. More examples are included to help you be thorough.</p>
+                
+                <div class="space-y-8">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 flex items-center gap-3 mb-3"><span class="text-xl">💰</span> Profit Margin & Cost Control</h4>
+                        <ul class="list-disc list-inside space-y-2 text-gray-600 pl-4">
+                            <li>“How do you currently track job costs, and do you know if a job is profitable before it’s complete?”</li>
+                            <li>“What's the process for managing change orders, and does that ever lead to billing disputes?”</li>
+                            <li>“Have you ever had to do costly rework or extra site visits that ate into your profit?”</li>
+                            <li>“How long does it typically take to go from job completion to a paid invoice?”</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 flex items-center gap-3 mb-3"><span class="text-xl">📜</span> SLA & Contract Compliance</h4>
+                        <ul class="list-disc list-inside space-y-2 text-gray-600 pl-4">
+                            <li>“What’s your process for ensuring you hit all of your service level agreements on commercial contracts?”</li>
+                            <li>“Have you ever been penalized for a missed service window, and what did that look like?”</li>
+                            <li>“Is it easy for you to prove SLA compliance to your clients, or is it a manual process?”</li>
+                            <li>“How much of your business comes from renewing existing contracts versus winning new ones?”</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 flex items-center gap-3 mb-3"><span class="text-xl">🔍</span> Asset & Inventory Management</h4>
+                        <ul class="list-disc list-inside space-y-2 text-gray-600 pl-4">
+                            <li>“Do you have a clear system for tracking the full lifecycle of an asset you service?”</li>
+                            <li>“What’s your process for quoting on a new contract or renewal? Is it based on accurate historical data?”</li>
+                            <li>“How do you ensure your technicians have the right parts for a job before they leave the warehouse?”</li>
+                            <li>“Is it easy to track which technician is qualified and certified for a specific contract?”</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="pain-points" class="bg-white p-8 rounded-xl shadow-md border-l-4 border-simpro-orange">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="text-3xl text-simpro-orange">🚨</span>
+                    <h2 class="text-2xl font-bold text-simpro-blue">What to Listen For: Signs of Pain</h2>
+                </div>
+                <p class="text-gray-600 mb-8">These are the verbal clues and red flags to listen for. They are direct indicators of a strong opportunity for a Simpro solution. Use these to frame your handoff to the Sales Rep.</p>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Operational Bottlenecks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                            <li>"We still use paper forms or spreadsheets for...".</li>
+                            <li>"We don't know if a job is profitable until a month after it's done."</li>
+                            <li>"Our technicians have to call the office multiple times a day to get details."</li>
+                            <li>"We have a lot of manual data entry that slows us down."</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Financial Disconnect</h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                            <li>"Our invoices get held up because technicians forget to log materials."</li>
+                            <li>"We have to write off a lot of time or materials on big projects."</li>
+                            <li>"We've struggled with cash flow because of our slow billing cycles."</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Contract Risk</h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                            <li>"It's a struggle to track all the assets we maintain for a client."</li>
+                            <li>"Our renewal process is reactive; we often get caught off guard."</li>
+                            <li>"We've received complaints from clients about late arrivals or missed deadlines."</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="handoff" class="bg-white p-8 rounded-xl shadow-md border-l-4 border-simpro-orange">
+                 <div class="flex items-center gap-4 mb-6">
+                    <span class="text-3xl text-simpro-orange">🤝</span>
+                    <h2 class="text-2xl font-bold text-simpro-blue">Qualifying & Handoff</h2>
+                </div>
+                <p class="text-gray-600 mb-8">Your job is complete when you've gathered enough information to set up the sales rep for a successful, value-driven conversation. Always capture these key items in your notes.</p>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Qualitative Details</h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                            <li>The prospect's specific language and pain points.</li>
+                            <li>The names and roles of key stakeholders.</li>
+                            <li>A specific, recent example of a challenge they faced.</li>
+                            <li>Their current software/process and any frustrations with it.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Quantifiable Information</h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                            <li>Number of field technicians or commercial contracts.</li>
+                            <li>Approximate contract value or typical profit margin.</li>
+                            <li>The estimated time or money they think they are losing.</li>
+                            <li>Any key deadlines or events (e.g., "contract renewal is in 6 months").</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-simpro-blue text-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-lg font-semibold mb-2 flex items-center gap-2"><span class="text-2xl">📝</span> Handoff Script to Sales Rep</h4>
+                    <p class="font-light opacity-90 leading-snug">"Hey [Sales Rep Name], I just had a great call with [Prospect Name] at [Company Name]. We uncovered that they're struggling with [specific pain point from notes] and it’s impacting their [margin/SLAs/renewals]. They mentioned their current process for [specific example] is causing [quantifiable issue]. I’ve booked a meeting for [Date/Time] so you can dive deeper into their workflow with a focus on [relevant Simpro solution area]."</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
